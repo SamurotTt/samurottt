@@ -11,4 +11,4 @@ Here are some ideas to get you started:
 - 🤔 I’m looking for help with EVERTHING...
 
 ## <gatinho, gatinho🐱, pspsp🥰/>
-![gatinho, gatinho🐱, pspsp🥰](https://api.thecatapi.com/v1/images/search?format=src&size=full)
+![gatinho, gatinho🐱, pspsp🥰](https://api.thecatapi.com/v1/images/search)
